@@ -53,8 +53,8 @@ Vim code:
         return 0;
     }
 Result:
-    ps -p $$ -o pid,ppid,comm
-    pstree -p -s $$
+    Welcome To IT007, I am <your_Student_ID>
+    vim da dong binh thuong
 ```
 ## Bài tập 3: Multithreading với pthread
 ```c
